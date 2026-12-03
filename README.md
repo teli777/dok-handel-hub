@@ -26,6 +26,12 @@ Wybiera się produkt i styl opisu, dopisuje uwagę i klika „Wygeneruj opis”.
 
 ![Generator ofert](images/generator.png)
 
+## Zdjęcia
+
+Biblioteka trzyma zdjęcia produktów. Można dodać pliki, przypisać je do karty i pobrać wszystko jako JPG.
+
+![Zdjęcia produktów](images/zdjecia.jpg)
+
 ## Aukcje
 
 Allegro, eBay, OLX i Vinted mają osobny stan połączenia. Pod spodem jest kolejka publikacji: oferta, platforma, cena i status. „Kopiuj” i „Pobierz” biorą szkic. Usunięcie zdejmuje pozycję z kolejki.
