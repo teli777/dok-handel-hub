@@ -1,14 +1,35 @@
-# Kartoteka produktów
+# Handel Hub
 
-Panel do spisu rzeczy na sprzedaż: koszt, status, zdjęcia i szkic oferty. Wejście jest hasłem. Bez niego serwer nie pokazuje strony, więc nie ma zrzutu wnętrza. W środku są prawdziwe karty produktów i nie wkładam ich do opisu.
+Panel do spisu rzeczy na sprzedaż. Po lewej są pulpit, produkty, statusy i naprawy, generator ofert, aukcje, zdjęcia, integracje, szkice i Snajper.
 
-## Jak się z tego korzysta
+## Pulpit
 
-1. Zaloguj się.
-2. Dodaj produkt i uzupełnij koszty, status oraz zdjęcia.
-3. Przygotuj szkic oferty i przeczytaj go, zanim cokolwiek wyślesz na zewnątrz.
-4. Osobny widok trzyma lokalne szkice. Nie oznacza to, że oferta jest już wystawiona.
-5. Osobny widok służy do ustawienia połączenia z serwisem aukcyjnym.
-6. Gdy trzeba przenieść spis, użyj eksportu do pliku. Eksport nie zabiera haseł.
+Na górze widać kapitał w towarze, prognozowany przychód, potencjalny zysk i liczbę rzeczy do działania. Niżej są skróty: przejrzyj produkty, przygotuj ofertę, zaplanuj działania.
 
-Jasny pulpit z zielonym akcentem to aktualny wygląd. Starszy opis granatowego menu dotyczy poprzedniej wersji i nie jest już tym, co widać po wejściu.
+![Pulpit sprzedaży](images/pulpit.png)
+
+## Produkty
+
+Tabela ma nazwę, źródło, status, zakup, dodatki, cenę i zysk. Da się filtrować, szukać po nazwie albo SKU i wyeksportować CSV.
+
+![Lista produktów](images/produkty.png)
+
+## Statusy i naprawy
+
+Karty stoją w kolumnach: do kupienia, naprawa, gotowy, wystawiony. Przy karcie widać notatkę, koszt i listę statusu.
+
+![Statusy i naprawy](images/statusy.png)
+
+## Generator ofert
+
+Wybiera się produkt i styl opisu, dopisuje uwagę i klika „Wygeneruj opis”. Po prawej jest gotowy tekst do skopiowania. Zaznaczone serwisy można dodać do kolejki. Sam opis nie jest jeszcze publikacją.
+
+![Generator ofert](images/generator.png)
+
+## Aukcje
+
+Allegro, eBay, OLX i Vinted mają osobny stan połączenia. Pod spodem jest kolejka publikacji: oferta, platforma, cena i status. „Kopiuj” i „Pobierz” biorą szkic. Usunięcie zdejmuje pozycję z kolejki.
+
+![Integracje i kolejka aukcji](images/aukcje.png)
+
+Na zrzutach są prawdziwe pozycje z magazynu.
